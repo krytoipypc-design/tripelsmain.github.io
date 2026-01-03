@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>TRIPELS — киберспортивная команда Minecraft</title>
+  <meta name="description" content="TRIPELS — новая и амбициозная киберспортивная команда по Minecraft. Матчи, трансляции, команда, ценности и сообщество." />
+  <meta name="keywords" content="TRIPELS, Minecraft киберспорт, Minecraft esports, команда Minecraft, киберспортивная команда" />
+  <meta name="author" content="TRIPELS" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="TRIPELS — Minecraft Esports" />
+  <meta property="og:description" content="Команда TRIPELS — сила команды, дружбы и побед в Minecraft киберспорте." />
+  <meta property="og:type" content="website" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #070a0f;
+      --card: rgba(20, 25, 35, 0.75);
+      --accent: #6bff00;
+      --accent2: #7c3aed;
+      --text: #f1f5f9;
+      --muted: #9ca3af;
+      --glow: 0 0 25px rgba(107,255,0,0.45);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #0f172a, var(--bg));
+      color: var(--text);
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Orbitron', sans-serif;
+      letter-spacing: 1px;
+    }
+
+    a { text-decoration: none; color: var(--accent); }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('https://i.imgur.com/2nCt3Sbl.png') center/cover no-repeat;
+      opacity: 0.08;
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 900px;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 5rem);
+      font-weight: 900;
+      text-shadow: var(--glow);
+    }
+
+    .hero p {
+      margin: 25px auto;
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 700px;
+    }
+
+    .hero span {
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 36px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #000;
+      font-weight: 700;
+      box-shadow: var(--glow);
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 0 45px rgba(107,255,0,0.7);
+    }
+
+    section {
+      padding: 90px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin: 15px auto 50px;
+      max-width: 750px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 35px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.06);
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(124,92,246,0.35);
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 60px 20px;
+      text-align: center;
+      background: #020409;
+      color: var(--muted);
+    }
+
+    .socials a {
+      margin: 0 15px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .hero p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>TR<span>I</span>PELS</h1>
+      <p><strong>TRIPELS — сила команды, дружбы и побед.</strong><br>
+        Киберспортивная команда по <span>Minecraft</span>, где ценятся развитие, доверие и путь к вершине.
+      </p>
+      <a href="#about" class="btn">Узнать о команде</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container center">
+      <h2>Кто мы</h2>
+      <p class="subtitle">TRIPELS — молодая и амбициозная Minecraft Esports команда, созданная для побед и сильного сообщества.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Ценности</h3>
+          <p>Командная работа, уважение, дружба, доверие и постоянное развитие — основа нашего успеха.</p>
+        </div>
+        <div class="card">
+          <h3>Тренер</h3>
+          <p><strong>Владимир</strong> — главный тренер TRIPELS. Формирует стратегию, дисциплину и командный дух.</p>
+        </div>
+        <div class="card">
+          <h3>Дисциплина</h3>
+          <p>Minecraft Esports — соревновательная игра, где решают скилл, мышление и командное взаимодействие.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATCHES -->
+  <section style="background:#0b0f19">
+    <div class="container center">
+      <h2>Матчи</h2>
+      <p class="subtitle">Мы играем официальные и тренировочные матчи каждый месяц.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Регулярные игры</h3>
+          <p>Команда TRIPELS постоянно участвует в матчах и повышает уровень игры.</p>
+        </div>
+        <div class="card">
+          <h3>YouTube</h3>
+          <p>Трансляции, записи и лучшие моменты доступны на нашем канале.</p>
+          <p><a href="https://www.youtube.com/@TripelsMain" target="_blank">@TripelsMain</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIALS -->
+  <section>
+    <div class="container center">
+      <h2>Сообщество</h2>
+      <p class="subtitle">Присоединяйся к TRIPELS и стань частью команды.</p>
+      <div class="socials">
+        <a href="https://www.youtube.com/@TripelsMain" target="_blank">YouTube</a>
+        <a href="https://vk.com/tripelsmain" target="_blank">VK</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Сотрудничество и вопросы:</p>
+    <p><a href="mailto:tripelsmain@gmail.com">tripelsmain@gmail.com</a></p>
+    <br>
+    <p>© 2026 TRIPELS — Minecraft Esports Team</p>
+  </footer>
+
+</body>
+</html>
